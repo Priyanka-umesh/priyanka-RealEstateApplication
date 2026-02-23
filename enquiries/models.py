@@ -10,7 +10,7 @@ class Enquiry(models.Model):
     property = models.ForeignKey(Property, on_delete=models.CASCADE)
     sender = models.ForeignKey(User, on_delete=models.CASCADE, related_name="sent_inquiries")
     owner = models.ForeignKey(User, on_delete=models.CASCADE, related_name="received_inquiries")
-
+    nayana=models.ForeignKey(User, on_delete=models.CASCADE, related_name="received_inquiries")
     message = models.TextField()
     status = models.CharField(max_length=20)
 
